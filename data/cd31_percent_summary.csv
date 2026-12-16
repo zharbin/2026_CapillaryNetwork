@@ -1,0 +1,6 @@
+condition,n_cross_sections,mean_percent_cd31,sd_percent_cd31
+Healthy - Adipose,50,0.0738,0.0875
+Healthy - Glandular,50,1.7789,0.8181
+Week 1,50,0.0,0.0
+Week 4,50,1.3682,0.3727
+Week 16,50,1.8186,0.6669

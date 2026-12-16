@@ -1,0 +1,251 @@
+condition,timepoint_for_morphology,histology_section,cross_section,percent_cd31
+Healthy - Adipose,0,3235_L2,1,0.0
+Healthy - Adipose,0,3235_L2,2,0.0
+Healthy - Adipose,0,3235_L2,3,0.0
+Healthy - Adipose,0,3235_L2,4,0.0
+Healthy - Adipose,0,3235_L2,5,0.094653
+Healthy - Adipose,0,3235_L2,6,0.064582
+Healthy - Adipose,0,3235_L2,7,0.0
+Healthy - Adipose,0,3235_L2,8,0.0
+Healthy - Adipose,0,3235_L2,9,0.0
+Healthy - Adipose,0,3235_L2,10,0.033246
+Healthy - Adipose,0,3235_L2,11,0.0
+Healthy - Adipose,0,3235_L2,12,0.022886
+Healthy - Adipose,0,3235_L2,13,0.005334
+Healthy - Adipose,0,3235_L2,14,0.0
+Healthy - Adipose,0,3235_L2,15,0.0
+Healthy - Adipose,0,3235_L2,16,0.026761
+Healthy - Adipose,0,3235_L2,17,0.040108
+Healthy - Adipose,0,3235_L2,18,0.060564
+Healthy - Adipose,0,3235_L2,19,0.089725
+Healthy - Adipose,0,3235_L2,20,0.382532
+Healthy - Adipose,0,3235_L2,21,0.065123
+Healthy - Adipose,0,3235_L2,22,0.058841
+Healthy - Adipose,0,3235_L2,23,0.0
+Healthy - Adipose,0,3235_L2,24,0.248862
+Healthy - Adipose,0,3235_L2,25,0.048459
+Healthy - Adipose,0,5072_R4A,1,0.015747
+Healthy - Adipose,0,5072_R4A,2,0.14576
+Healthy - Adipose,0,5072_R4A,3,0.036692
+Healthy - Adipose,0,5072_R4A,4,0.145023
+Healthy - Adipose,0,5072_R4A,5,0.194633
+Healthy - Adipose,0,5072_R4A,6,0.019757
+Healthy - Adipose,0,5072_R4A,7,0.154593
+Healthy - Adipose,0,5072_R4A,8,0.197688
+Healthy - Adipose,0,5072_R4A,9,0.320064
+Healthy - Adipose,0,5072_R4A,10,0.0
+Healthy - Adipose,0,5072_R4A,11,0.07303
+Healthy - Adipose,0,5072_R4A,12,0.082194
+Healthy - Adipose,0,5072_R4A,13,0.141449
+Healthy - Adipose,0,5072_R4A,14,0.199358
+Healthy - Adipose,0,5072_R4A,15,0.004492
+Healthy - Adipose,0,5072_R4A,16,0.027874
+Healthy - Adipose,0,5072_R4A,17,0.109723
+Healthy - Adipose,0,5072_R4A,18,0.198448
+Healthy - Adipose,0,5072_R4A,19,0.007824
+Healthy - Adipose,0,5072_R4A,20,0.040521
+Healthy - Adipose,0,5072_R4A,21,0.086279
+Healthy - Adipose,0,5072_R4A,22,0.109745
+Healthy - Adipose,0,5072_R4A,23,0.013565
+Healthy - Adipose,0,5072_R4A,24,0.066809
+Healthy - Adipose,0,5072_R4A,25,0.05593
+Healthy - Glandular,0,Gland_Part1,1,0.289196
+Healthy - Glandular,0,Gland_Part1,2,0.26047
+Healthy - Glandular,0,Gland_Part1,3,1.34688
+Healthy - Glandular,0,Gland_Part1,4,2.524426
+Healthy - Glandular,0,Gland_Part1,5,1.600444
+Healthy - Glandular,0,Gland_Part1,6,1.89195
+Healthy - Glandular,0,Gland_Part1,7,2.053065
+Healthy - Glandular,0,Gland_Part1,8,2.597541
+Healthy - Glandular,0,Gland_Part1,9,2.593643
+Healthy - Glandular,0,Gland_Part1,10,1.225298
+Healthy - Glandular,0,Gland_Part1,11,1.981238
+Healthy - Glandular,0,Gland_Part1,12,1.773561
+Healthy - Glandular,0,Gland_Part1,13,2.218951
+Healthy - Glandular,0,Gland_Part1,14,1.445972
+Healthy - Glandular,0,Gland_Part1,15,1.166414
+Healthy - Glandular,0,Gland_Part1,16,2.357196
+Healthy - Glandular,0,Gland_Part1,17,1.104713
+Healthy - Glandular,0,Gland_Part1,18,0.852067
+Healthy - Glandular,0,Gland_Part1,19,2.819084
+Healthy - Glandular,0,Gland_Part1,20,2.709777
+Healthy - Glandular,0,Gland_Part1,21,0.892492
+Healthy - Glandular,0,Gland_Part1,22,1.545974
+Healthy - Glandular,0,Gland_Part1,23,1.125824
+Healthy - Glandular,0,Gland_Part1,24,1.259253
+Healthy - Glandular,0,Gland_Part1,25,1.371219
+Healthy - Glandular,0,Gland_Part2,1,1.337444
+Healthy - Glandular,0,Gland_Part2,2,2.073455
+Healthy - Glandular,0,Gland_Part2,3,0.653249
+Healthy - Glandular,0,Gland_Part2,4,0.987601
+Healthy - Glandular,0,Gland_Part2,5,0.392907
+Healthy - Glandular,0,Gland_Part2,6,2.412463
+Healthy - Glandular,0,Gland_Part2,7,3.580976
+Healthy - Glandular,0,Gland_Part2,8,1.675303
+Healthy - Glandular,0,Gland_Part2,9,1.270613
+Healthy - Glandular,0,Gland_Part2,10,1.983736
+Healthy - Glandular,0,Gland_Part2,11,1.905606
+Healthy - Glandular,0,Gland_Part2,12,3.28583
+Healthy - Glandular,0,Gland_Part2,13,3.453535
+Healthy - Glandular,0,Gland_Part2,14,2.689564
+Healthy - Glandular,0,Gland_Part2,15,1.580641
+Healthy - Glandular,0,Gland_Part2,16,2.566876
+Healthy - Glandular,0,Gland_Part2,17,0.294312
+Healthy - Glandular,0,Gland_Part2,18,1.264955
+Healthy - Glandular,0,Gland_Part2,19,2.600426
+Healthy - Glandular,0,Gland_Part2,20,3.062208
+Healthy - Glandular,0,Gland_Part2,21,1.735783
+Healthy - Glandular,0,Gland_Part2,22,1.406042
+Healthy - Glandular,0,Gland_Part2,23,2.140246
+Healthy - Glandular,0,Gland_Part2,24,1.944005
+Healthy - Glandular,0,Gland_Part2,25,1.64232
+Week 1,1,5061_R1A,1,0.0
+Week 1,1,5061_R1A,2,0.0
+Week 1,1,5061_R1A,3,0.0
+Week 1,1,5061_R1A,4,0.0
+Week 1,1,5061_R1A,5,0.0
+Week 1,1,5061_R1A,6,0.0
+Week 1,1,5061_R1A,7,0.0
+Week 1,1,5061_R1A,8,0.0
+Week 1,1,5061_R1A,9,0.0
+Week 1,1,5061_R1A,10,0.0
+Week 1,1,5061_R1A,11,0.0
+Week 1,1,5061_R1A,12,0.0
+Week 1,1,5061_R1A,13,0.0
+Week 1,1,5061_R1A,14,0.0
+Week 1,1,5061_R1A,15,0.0
+Week 1,1,5061_R1A,16,0.0
+Week 1,1,5061_R1A,17,0.0
+Week 1,1,5061_R1A,18,0.0
+Week 1,1,5061_R1A,19,0.0
+Week 1,1,5061_R1A,20,0.0
+Week 1,1,5061_R1A,21,0.0
+Week 1,1,5061_R1A,22,0.0
+Week 1,1,5061_R1A,23,0.0
+Week 1,1,5061_R1A,24,0.0
+Week 1,1,5061_R1A,25,0.0
+Week 1,1,5061_L4A,1,0.0
+Week 1,1,5061_L4A,2,0.0
+Week 1,1,5061_L4A,3,0.0
+Week 1,1,5061_L4A,4,0.0
+Week 1,1,5061_L4A,5,0.0
+Week 1,1,5061_L4A,6,0.0
+Week 1,1,5061_L4A,7,0.0
+Week 1,1,5061_L4A,8,0.0
+Week 1,1,5061_L4A,9,0.0
+Week 1,1,5061_L4A,10,0.0
+Week 1,1,5061_L4A,11,0.0
+Week 1,1,5061_L4A,12,0.0
+Week 1,1,5061_L4A,13,0.0
+Week 1,1,5061_L4A,14,0.0
+Week 1,1,5061_L4A,15,0.0
+Week 1,1,5061_L4A,16,0.0
+Week 1,1,5061_L4A,17,0.0
+Week 1,1,5061_L4A,18,0.0
+Week 1,1,5061_L4A,19,0.0
+Week 1,1,5061_L4A,20,0.0
+Week 1,1,5061_L4A,21,0.0
+Week 1,1,5061_L4A,22,0.0
+Week 1,1,5061_L4A,23,0.0
+Week 1,1,5061_L4A,24,0.0
+Week 1,1,5061_L4A,25,0.0
+Week 4,4,3235_R1A,1,1.431217
+Week 4,4,3235_R1A,2,1.848276
+Week 4,4,3235_R1A,3,1.460725
+Week 4,4,3235_R1A,4,1.300612
+Week 4,4,3235_R1A,5,1.378742
+Week 4,4,3235_R1A,6,1.333224
+Week 4,4,3235_R1A,7,1.762967
+Week 4,4,3235_R1A,8,2.010857
+Week 4,4,3235_R1A,9,2.218169
+Week 4,4,3235_R1A,10,1.278138
+Week 4,4,3235_R1A,11,2.436094
+Week 4,4,3235_R1A,12,1.065922
+Week 4,4,3235_R1A,13,1.408158
+Week 4,4,3235_R1A,14,1.02902
+Week 4,4,3235_R1A,15,1.595968
+Week 4,4,3235_R1A,16,0.697978
+Week 4,4,3235_R1A,17,0.792398
+Week 4,4,3235_R1A,18,1.651174
+Week 4,4,3235_R1A,19,0.93365
+Week 4,4,3235_R1A,20,1.526706
+Week 4,4,3235_R1A,21,1.0625
+Week 4,4,3235_R1A,22,0.66899
+Week 4,4,3235_R1A,23,1.00098
+Week 4,4,3235_R1A,24,1.103307
+Week 4,4,3235_R1A,25,1.844334
+Week 4,4,3235_L4A,1,1.232087
+Week 4,4,3235_L4A,2,1.353734
+Week 4,4,3235_L4A,3,1.292967
+Week 4,4,3235_L4A,4,1.756977
+Week 4,4,3235_L4A,5,2.11417
+Week 4,4,3235_L4A,6,1.230183
+Week 4,4,3235_L4A,7,1.418393
+Week 4,4,3235_L4A,8,1.061566
+Week 4,4,3235_L4A,9,1.341883
+Week 4,4,3235_L4A,10,1.430603
+Week 4,4,3235_L4A,11,1.437862
+Week 4,4,3235_L4A,12,1.428699
+Week 4,4,3235_L4A,13,1.314191
+Week 4,4,3235_L4A,14,0.855496
+Week 4,4,3235_L4A,15,1.183868
+Week 4,4,3235_L4A,16,1.424951
+Week 4,4,3235_L4A,17,1.190481
+Week 4,4,3235_L4A,18,1.507883
+Week 4,4,3235_L4A,19,1.596435
+Week 4,4,3235_L4A,20,0.981109
+Week 4,4,3235_L4A,21,1.542153
+Week 4,4,3235_L4A,22,0.893402
+Week 4,4,3235_L4A,23,1.249022
+Week 4,4,3235_L4A,24,1.56682
+Week 4,4,3235_L4A,25,1.164036
+Week 16,16,5044_R2A,1,1.525811
+Week 16,16,5044_R2A,2,0.886502
+Week 16,16,5044_R2A,3,2.199014
+Week 16,16,5044_R2A,4,1.169227
+Week 16,16,5044_R2A,5,1.812132
+Week 16,16,5044_R2A,6,2.184487
+Week 16,16,5044_R2A,7,1.068728
+Week 16,16,5044_R2A,8,2.235081
+Week 16,16,5044_R2A,9,1.132024
+Week 16,16,5044_R2A,10,2.552422
+Week 16,16,5044_R2A,11,1.45616
+Week 16,16,5044_R2A,12,1.571313
+Week 16,16,5044_R2A,13,2.028839
+Week 16,16,5044_R2A,14,0.853413
+Week 16,16,5044_R2A,15,2.991328
+Week 16,16,5044_R2A,16,1.107573
+Week 16,16,5044_R2A,17,0.879271
+Week 16,16,5044_R2A,18,1.616041
+Week 16,16,5044_R2A,19,1.512261
+Week 16,16,5044_R2A,20,2.501706
+Week 16,16,5044_R2A,21,1.898684
+Week 16,16,5044_R2A,22,1.118144
+Week 16,16,5044_R2A,23,1.86281
+Week 16,16,5044_R2A,24,1.101914
+Week 16,16,5044_R2A,25,1.408906
+Week 16,16,5044_L3A,1,1.944644
+Week 16,16,5044_L3A,2,2.324002
+Week 16,16,5044_L3A,3,2.40752
+Week 16,16,5044_L3A,4,1.700589
+Week 16,16,5044_L3A,5,1.785033
+Week 16,16,5044_L3A,6,2.391381
+Week 16,16,5044_L3A,7,2.923104
+Week 16,16,5044_L3A,8,2.11214
+Week 16,16,5044_L3A,9,2.358196
+Week 16,16,5044_L3A,10,1.473086
+Week 16,16,5044_L3A,11,1.299315
+Week 16,16,5044_L3A,12,4.05118
+Week 16,16,5044_L3A,13,2.746852
+Week 16,16,5044_L3A,14,1.667607
+Week 16,16,5044_L3A,15,2.265469
+Week 16,16,5044_L3A,16,1.543611
+Week 16,16,5044_L3A,17,2.503166
+Week 16,16,5044_L3A,18,2.880335
+Week 16,16,5044_L3A,19,1.551917
+Week 16,16,5044_L3A,20,1.267446
+Week 16,16,5044_L3A,21,1.74117
+Week 16,16,5044_L3A,22,1.424734
+Week 16,16,5044_L3A,23,1.62488
+Week 16,16,5044_L3A,24,1.628732
+Week 16,16,5044_L3A,25,0.642462

@@ -1,0 +1,67 @@
+quantity,source,timepoint,bin_min,bin_max,count
+branch_length_um,Okonkwo et al. 2020 [ref 20],all,5.0,10.0,3218
+branch_length_um,Okonkwo et al. 2020 [ref 20],all,10.0,50.0,5540
+branch_length_um,Okonkwo et al. 2020 [ref 20],all,50.0,100.0,1701
+branch_length_um,Okonkwo et al. 2020 [ref 20],all,100.0,300.0,1310
+branch_order,Urao et al. 2016 [ref 19],all,1.0,1.0,10
+branch_order,Urao et al. 2016 [ref 19],all,2.0,2.0,46
+branch_order,Urao et al. 2016 [ref 19],all,3.0,3.0,32
+branch_order,Urao et al. 2016 [ref 19],all,4.0,4.0,9
+branch_order,Urao et al. 2016 [ref 19],all,5.0,5.0,3
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,0.0,4.0,0
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,4.0,8.0,15
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,8.0,12.0,13
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,12.0,16.0,10
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,16.0,20.0,4
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,20.0,24.0,2
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,24.0,28.0,0
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,28.0,32.0,0
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,32.0,36.0,2
+min_feret_diameter_um,"this study, histology (Fig. 2)",healthy,36.0,40.0,1
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,0.5,1.0,0
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,1.0,1.5,6
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,1.5,2.0,6
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,2.0,2.5,6
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,2.5,3.0,13
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,3.0,3.5,5
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,3.5,4.0,6
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,4.0,4.5,2
+wall_thickness_um,"this study, histology (Fig. 2)",healthy,4.5,5.0,3
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,0.0,4.0,0
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,4.0,8.0,6
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,8.0,12.0,25
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,12.0,16.0,14
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,16.0,20.0,11
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,20.0,24.0,3
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,24.0,28.0,2
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,28.0,32.0,0
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,32.0,36.0,1
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 4,36.0,40.0,3
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,0.5,1.0,0
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,1.0,1.5,6
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,1.5,2.0,9
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,2.0,2.5,29
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,2.5,3.0,11
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,3.0,3.5,5
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,3.5,4.0,3
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,4.0,4.5,1
+wall_thickness_um,"this study, histology (Fig. 2)",week 4,4.5,5.0,0
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,0.0,4.0,0
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,4.0,8.0,8
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,8.0,12.0,17
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,12.0,16.0,11
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,16.0,20.0,8
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,20.0,24.0,13
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,24.0,28.0,1
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,28.0,32.0,1
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,32.0,36.0,1
+min_feret_diameter_um,"this study, histology (Fig. 2)",week 16,36.0,40.0,0
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,0.5,1.0,0
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,1.0,1.5,2
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,1.5,2.0,7
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,2.0,2.5,15
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,2.5,3.0,15
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,3.0,3.5,15
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,3.5,4.0,5
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,4.0,4.5,1
+wall_thickness_um,"this study, histology (Fig. 2)",week 16,4.5,5.0,0
